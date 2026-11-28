@@ -1,7 +1,7 @@
 # Nand to Tetris – I (ETCCNT301) – Capstone Project: Make the Computer Draw a Box
 
-**Name:** Karan Singh Negi
-**Roll No:** 2501010261
+**Name:** Karan Singh Negi <br>
+**Roll No:** 2501010261 <br>
 **K:** 61 (last two digits of roll number)
 
 ## Personal values from K
